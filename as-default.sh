@@ -1,12 +1,14 @@
 # Check for app ID
+# ----------------------------------------------
 # osascript -e 'id of app "Visual Studio Code"'
 # Emacs = org.gnu.emacs
 # VSCode = com.microsoft.VSCode
 # VSCode Insiders = com.microsoft.VSCodeInsiders
 # Zed Editor = dev.zed.Zed
+# Vimr = com.qvacua.VimR
 
-sudo duti -vs com.microsoft.VSCode public.shell-vscript all;
-duti -vs com.microsoft.VSCode public.shell-vscript all;
+sudo duti -vs com.microsoft.VSCode public.shell-vscript all
+duti -vs com.microsoft.VSCode public.shell-vscript all
 # duti -vs com.microsoft.VSCode public.unix-executable all;
 # sudo duti -vs com.microsoft.VSCode public.unix-executable all;
 
@@ -46,7 +48,7 @@ sudo duti -vs com.microsoft.VSCode .tex all
 sudo duti -vs com.microsoft.VSCode .toml all
 sudo duti -vs com.microsoft.VSCode .ts all
 sudo duti -vs com.microsoft.VSCode .tsx all
-sudo duti -vs com.microsoft.VSCode .txt all
+# sudo duti -vs com.microsoft.VSCode .txt all
 sudo duti -vs com.microsoft.VSCode .vue all
 sudo duti -vs com.microsoft.VSCode .yaml all
 sudo duti -vs com.microsoft.VSCode .yml all
@@ -87,7 +89,7 @@ duti -vs com.microsoft.VSCode .tex all
 duti -vs com.microsoft.VSCode .toml all
 duti -vs com.microsoft.VSCode .ts all
 duti -vs com.microsoft.VSCode .tsx all
-duti -vs com.microsoft.VSCode .txt all
+# duti -vs com.microsoft.VSCode .txt all
 duti -vs com.microsoft.VSCode .vue all
 duti -vs com.microsoft.VSCode .yaml all
 duti -vs com.microsoft.VSCode .yml all
